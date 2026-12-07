@@ -1,0 +1,37 @@
+{
+  "vehicles": 146644,
+  "share_scrapped_by_end_2025": 0.086,
+  "true_lifetime": {
+    "shape": 2.2,
+    "scale_by_family": {
+      "CITY 110": 17.0,
+      "CITY 125": 16.0,
+      "TOUR 150": 15.0,
+      "SPORT 155": 11.0,
+      "SCOOT 125": 13.0,
+      "SPORT 250": 10.0
+    }
+  },
+  "sales_backtest": {
+    "combined (this project)": {
+      "total_wape": 0.0313,
+      "total_bias": -0.0228,
+      "family_wape": 0.0569
+    },
+    "flat 12-month average": {
+      "total_wape": 0.1204,
+      "total_bias": -0.0493,
+      "family_wape": 0.1287
+    },
+    "seasonal naive": {
+      "total_wape": 0.0493,
+      "total_bias": -0.0493,
+      "family_wape": 0.0648
+    }
+  },
+  "parts_wape_overall": {
+    "fleet-driven": 0.092,
+    "last 12 months average": 0.163,
+    "same month last year": 0.165
+  }
+}

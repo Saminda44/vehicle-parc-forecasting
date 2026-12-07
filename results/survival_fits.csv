@@ -1,0 +1,4 @@
+fit,shape,scale,median_life
+censored Weibull (this project),2.12,16.67,14.02
+scrapped bikes only,2.24,5.7,4.84
+running bikes counted as scrapped,1.41,4.67,3.6
