@@ -1,5 +1,7 @@
 # Vehicle Parc Forecasting
 
+[![CI](https://github.com/Saminda44/vehicle-parc-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/Saminda44/vehicle-parc-forecasting/actions/workflows/ci.yml) ![Python 3.12](https://img.shields.io/badge/python-3.12-blue) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Part of Spare Parts AI](https://img.shields.io/badge/portfolio-Spare%20Parts%20AI-17314f)](https://github.com/Saminda44/spare-parts-ai)
+
 Spare-parts demand starts with the bikes on the road. This project forecasts motorcycle
 sales, estimates how long bikes stay on the road (survival analysis with censoring),
 projects the bikes in operation by age, and uses that fleet to forecast parts demand.
